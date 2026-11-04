@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>录音重点整理</title><link rel="stylesheet" href="assets/report-theme.css"></head><body id="top"><aside><div class="brand">算法设计与分析<br><small style="font-weight:400;font-size:12px">课程复习材料 · 2026.10.31</small></div><nav><a class="" href="#s2">1 按录音先后整理</a><a class="" href="#s3">2 把老师的要求翻译成复习动作</a><a class="" href="#s4">3 录音与文字概要的区别</a><a class="" href="#s5">4 最短复习清单</a></nav></aside><main><div class="meta">录音 · 28 张课堂照片 · 2 页开放题笔记 · 2021 年秋试卷</div><div class="tools"><a href="算法课复习整理.html">逐章复习</a><a href="录音重点整理.html">录音时间索引</a><a href="课堂照片索引.html">全部课堂照片</a><button onclick="window.print()">打印或保存 PDF</button></div><h1 id="s1">算法课录音重点整理</h1>
+<p>录音《新录音 6》时长约 <strong>6 分 33 秒</strong>。下面按音频时间先整理重点，再对应你给出的文字概要。音频已使用两次本地语音识别交叉检查；数学符号、含混语句和句首片段仍有识别不确定性。<strong>这是整理转述，不是人工逐字听校后的逐字稿。</strong></p>
+<h2 id="s2">1 按录音先后整理</h2>
+<table>
+<thead>
+<tr>
+<th>大致时间</th>
+<th>可辨认的主题与要求</th>
+<th>应落实的复习任务</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>00:00—00:23</td>
+<td>片段开头是承接前文的说明，提及第一章；第一章完整重点未在此段清晰展开</td>
+<td>第一章范围主要依据你给的概要补充，不能把概要全文称作录音原话</td>
+</tr>
+<tr>
+<td>00:23—01:25</td>
+<td>第二章分治法；算法时间复杂性下界；二分检索、基于比较的排序；讨论还能不能更快</td>
+<td>分开证明 Ω(log n) 检索下界和 Ω(n log n) 比较排序下界</td>
+</tr>
+<tr>
+<td>01:25—02:13</td>
+<td>贪心法；部分背包；按单位重量效益的量度标准；为什么该标准能得到最优解；强调算法正确性证明</td>
+<td>会写 pᵢ/wᵢ，能用交换论证证明，不只背步骤</td>
+</tr>
+<tr>
+<td>02:13—03:07</td>
+<td>又回到前面的复杂度推导；排序的 n log n；矩阵乘法由 n³ 改进到约 n^2.81</td>
+<td>能展开归并递推；解释 Strassen 7 次子乘法和指数来源</td>
+</tr>
+<tr>
+<td>03:07—03:50</td>
+<td>动态规划；0/1 背包与 TSP 的递推公式；不只是记住符号，要知道为何这样写；给算例要能往下推</td>
+<td>每题写状态含义、边界、转移依据和填表顺序</td>
+</tr>
+<tr>
+<td>03:50—04:20</td>
+<td>继续强调算法时间复杂度：0/1 背包的 2ⁿ、TSP 动态规划的 n²2ⁿ，要求解释来源</td>
+<td>分清枚举、函数状态表示与容量表法；会数集合、端点、前驱</td>
+</tr>
+<tr>
+<td>04:20—04:46</td>
+<td>预告后续搜索方法，结合概要可对应回溯、分支限界；该处方法名称识别不够稳定</td>
+<td>用你的概要和往年题补充，不把模糊词强行逐字定稿</td>
+</tr>
+<tr>
+<td>04:46—05:32</td>
+<td>明确强调动态规划；较大的计算题会侧重这一部分；接着提到当天讲的最优检索树例子，要求会按例递推</td>
+<td>优先练最优二分检索树与其他 DP 算题，不能只看最终数值</td>
+</tr>
+<tr>
+<td>05:33—06:16</td>
+<td>可能出开放题，没有单一标准答案；举例谈 AI 对本课程的影响</td>
+<td>准备有案例、有课程知识联系、有边界条件的论述</td>
+</tr>
+<tr>
+<td>06:16—06:33</td>
+<td>结尾零散或不清晰内容，未得到可靠的新考点</td>
+<td>不扩写成新增出题范围</td>
+</tr>
+</tbody></table>
+<p>时间为识别分段后的近似定位，不表示每个论点在区间边界精确起止。</p>
+<h2 id="s3">2 把老师的要求翻译成复习动作</h2>
+<ol>
+<li>**会解释而非只记名称。**算法分类依据是什么，为什么要分类；哪个算法解决哪个问题。</li>
+<li>**会证明下界。**二分检索与比较排序分别数不同数量的结果，比较模型要写出来。</li>
+<li>**会推复杂度。**排序为什么有 log n 层，矩阵乘法为什么是 log₂7，TSP 为什么同时出现两个 n 和一个 2ⁿ。</li>
+<li>**会证明贪心正确。**部分背包的关键是可分割与收益密度下的等重量交换。</li>
+<li>**会推 DP 公式并手算。**0/1 背包、TSP、最优检索树不能只写一个脱离状态定义的公式。</li>
+<li>**重点练 DP 大题。**这既符合录音强调，也与这份往年试卷第四至六题合计 50 分相呼应；历史分值不等于今年保证。</li>
+<li>**准备 AI 开放题。**录音没有点名 ETH；ETH 是你在聊天中提出、后续经网络核对补充的案例。</li>
+</ol>
+<h2 id="s4">3 录音与文字概要的区别</h2>
+<ul>
+<li>“算法五特性、P/NP/NPC/NP-hard、频率计数”主要来自你的第一章概要及课堂照片，不能声称在这段录音开头完整讲清。</li>
+<li>“多段图、Floyd”由你的去年重点、课堂照片与 2021 年试卷明确支持。</li>
+<li>“启发式搜索问答”是你的可能考点补充，不标为录音已承诺题型。</li>
+<li>“回溯=深度优先、分支限界的 FIFO/LC”由你的概要展开并作概念澄清。</li>
+<li>“0/1 背包 O(2ⁿ)”的数字在录音与板书概要中均有对应，但不能据此抹去整数容量表法 O(nW)。完整解释见主整理 4.5。</li>
+</ul>
+<h2 id="s5">4 最短复习清单</h2>
+<p>**必须能独立推：**比较检索下界、比较排序下界、归并 n log n、Strassen n^(log₂7)、部分背包交换证明、0/1 背包转移与算例、TSP 转移与 n²2ⁿ 计数、最优检索树的 W/C/R 表与恢复树。</p>
+<p>**同时准备：**Dijkstra 松弛表、多段图顺推/逆推、Floyd 每轮矩阵、回溯和分支限界的剪枝依据，以及 AI/ETH 开放题。</p>
+<p>详细定义、推导、原题图和中间过程见《算法课复习整理》。</p>
+</main><a class="back" href="#top">回到顶部 ↑</a><script>document.addEventListener('click',event=>{const b=event.target.closest('button[data-panel]');if(b){const panel=document.getElementById(b.dataset.panel);if(!panel)return;const opening=panel.hidden;panel.hidden=!opening;b.setAttribute('aria-expanded',String(opening));b.textContent=opening?b.dataset.close:b.dataset.show;return}if(event.target.closest('[data-collapse-all]')){document.querySelectorAll('button[data-panel]').forEach(button=>{document.getElementById(button.dataset.panel).hidden=true;button.setAttribute('aria-expanded','false');button.textContent=button.dataset.show});document.querySelectorAll('details.worked-example').forEach(d=>d.open=false)}});</script></body></html>
